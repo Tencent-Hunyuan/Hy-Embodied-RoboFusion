@@ -1,0 +1,35 @@
+NOTICE
+
+RoboFusion
+Copyright (C) 2026 Tencent. All rights reserved.
+
+This project includes the following third-party open source components. Their respective copyright notices and license terms are retained in the corresponding source files or license files distributed with this project.
+
+1. STM32CubeH7 / STM32H7xx HAL Driver
+   - Copyright (c) 2017-2026 STMicroelectronics.
+   - License: BSD-3-Clause (or the applicable license terms in the STM32Cube package license)
+   - Location: code/Drivers/STM32H7xx_HAL_Driver/, code/CM4/Drivers/, code/CM7/Drivers/, code/CM4/Core/, code/CM7/Core/, code/Common/
+   - License file: code/Drivers/STM32H7xx_HAL_Driver/LICENSE.txt
+   - Reference: https://opensource.org/licenses/BSD-3-Clause
+
+2. ARM CMSIS (Cortex Microcontroller Software Interface Standard)
+   - Copyright (c) ARM Limited or its affiliates.
+   - License: Apache-2.0
+   - Location: code/Drivers/CMSIS/
+   - License files: code/Drivers/CMSIS/LICENSE.txt, code/Drivers/CMSIS/Device/ST/STM32H7xx/LICENSE.txt
+   - Reference: https://opensource.org/licenses/Apache-2.0
+
+3. LwIP (Lightweight IP TCP/IP stack) 2.1.2
+   - Copyright (c) 2001-2004 Swedish Institute of Computer Science. All rights reserved.
+   - Additional copyright holders are listed in the individual source files.
+   - License: BSD-3-Clause (modified BSD license)
+   - Location: code/Middlewares/Third_Party/LwIP/, code/CM7/Middlewares/Third_Party/LwIP/, code/CM7/LWIP/
+   - Reference: https://savannah.nongnu.org/projects/lwip/
+
+4. STM32H7 BSP Components (LAN8742)
+   - Copyright (c) 2017 STMicroelectronics.
+   - License: BSD-3-Clause (or the applicable license terms in the STM32Cube package license)
+   - Location: code/Drivers/BSP/Components/lan8742/, code/CM7/Drivers/BSP/Components/
+   - Reference: https://opensource.org/licenses/BSD-3-Clause
+
+This NOTICE file is provided for informational purposes only and does not modify any license terms. Please refer to the original license texts and copyright notices in the corresponding components for full details.

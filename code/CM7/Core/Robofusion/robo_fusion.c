@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Tencent. All rights reserved.
+ * Copyright (c) 2026-present Tencent. All rights reserved.
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -79,7 +79,7 @@ void BspLan937x_MdioWrite(uint32_t phy_addr, uint32_t reg_addr, uint32_t reg_val
 void Rofu_Init(void)
 {
     ps_msg = (ROFU_MSG_T *)CORE_SHARE_ADDR;
-    memset(ps_msg,0,sizeof(ROFU_MSG_T));
+    memset(ps_msg, 0, sizeof(ROFU_MSG_T));
     ps_msg->ecu_id = IP_ADDR3;
     MX_LWIP_Init();
     BspLan937x_Init();
